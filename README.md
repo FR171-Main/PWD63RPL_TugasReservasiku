@@ -47,13 +47,18 @@ Tugas UAS Praktikum Pemrograman Web Dinamis (PWD) — Aplikasi web manajemen res
 ## Tampilan Program
 
 ### 1. Halaman Login & Registrasi
-*(Drag & drop screenshot halaman Login di sini)*
+<img width="1113" height="1226" alt="Login_1" src="https://github.com/user-attachments/assets/0feea94e-99bd-468c-961f-4139db664a4c" />
+<img width="1113" height="1226" alt="Daftar_1" src="https://github.com/user-attachments/assets/8700f629-e765-40ce-9faa-682e94f1bcf4" />
 
 ### 2. Dashboard Client (Pengajuan & Riwayat Reservasi)
-*(Drag & drop screenshot halaman Client di sini)*
+<img width="2544" height="917" alt="Menu_Client_1" src="https://github.com/user-attachments/assets/ef45270d-8988-43d5-9c9d-4d330908a9d6" />
+<img width="2544" height="917" alt="Menu_Client_1" src="https://github.com/user-attachments/assets/ef45270d-8988-43d5-9c9d-4d330908a9d6" />
 
 ### 3. Dashboard Admin & Manajemen Reservasi
-*(Drag & drop screenshot halaman Admin Dashboard & Data Reservasi di sini)*
+<img width="2544" height="917" alt="Menu_Client_1" src="https://github.com/user-attachments/assets/ef45270d-8988-43d5-9c9d-4d330908a9d6" />
+<img width="2544" height="917" alt="Menu_Admin_2" src="https://github.com/user-attachments/assets/704794b7-3f56-4753-983b-45dfc82d260c" />
+<img width="2544" height="917" alt="Menu_Admin_3" src="https://github.com/user-attachments/assets/dff1a75d-4c56-4ad9-a625-25154b100900" />
+<img width="2544" height="917" alt="Menu_Admin_4" src="https://github.com/user-attachments/assets/d2e4aca5-dabb-45ee-a119-9953db87f82a" />
 
 ### 4. Halaman Laporan & Laporan Detail
-*(Drag & drop screenshot halaman Laporan Detail di sini)*
+<img width="2551" height="1020" alt="Menu_LaporanDetail_1" src="https://github.com/user-attachments/assets/298166eb-4d08-44d4-b6c6-c4fbab0547de" />
